@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1344" height="768" viewBox="0 0 1344 768">
+  <rect width="1344" height="768" fill="#FFFFFF"/>
+  <rect x="296" y="254" width="260" height="260" rx="42" fill="#0E1B2C"/>
+  <path d="M343 422V318l83 81 83-81v104h-33v-53l-50 49-50-49v53z" fill="#FFFFFF"/>
+  <rect x="358" y="441" width="137" height="12" fill="#FF5A1F"/>
+  <g fill="#0E1B2C" font-family="Liberation Sans Narrow,Liberation Sans,Arial Narrow,Arial" font-weight="700" letter-spacing="8">
+    <text x="598" y="331" font-size="190">MKTG</text>
+    <text x="598" y="522" font-size="190">MGMT</text>
+  </g>
+  <rect x="598" y="548" width="438" height="12" fill="#FF5A1F"/>
+  <text x="598" y="610" fill="#0E1B2C" font-family="Liberation Sans,Arial" font-size="43" letter-spacing="10">MKTGMGMT.COM</text>
+</svg>
